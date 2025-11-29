@@ -1,0 +1,21 @@
+===========================================
+CREATE .env FILE - COPY THIS CONTENT
+===========================================
+
+1. In your project root folder, create a new file named: .env
+   (Make sure it starts with a dot: .env)
+
+2. Copy and paste this EXACT content into the .env file:
+
+MONGODB_URI=mongodb+srv://arnaurdson_db_user:BIeD5rbaluQrnh1i@cluster0.pqlfxmo.mongodb.net/paintshop-management?retryWrites=true&w=majority
+
+3. Save the file
+
+4. Make sure the file is in the same folder as server.js
+
+===========================================
+YOUR CONNECTION STRING IS READY!
+===========================================
+
+Now run: npm start
+
