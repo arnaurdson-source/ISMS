@@ -370,8 +370,9 @@ const PRODUCT_VARIANTS = {
   "GLOSS ENAMEL": { units: ["1L", "4L", "20L"], amountLabel: "Quantity" },
   "NITRO CELLULOSE": { units: ["1L", "4L", "20L"], amountLabel: "Quantity" },
   // THINNER: type + unit
-  "THINNERS": {
-    type: ["High Gloss", "Standard", "Normal"],
+  // Types requested: Standard Thinners, High Gloss Thinners, Normal Thinners
+  "THINNER": {
+    type: ["Standard Thinners", "High Gloss Thinners", "Normal Thinners"],
     unit: ["1L", "5L"],
     amountLabel: "Quantity"
   },
