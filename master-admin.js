@@ -19,18 +19,9 @@ document.addEventListener('DOMContentLoaded', async () => {
     }
 
     // Verify we can access the API (using a non-sensitive endpoint first)
+    // Use DataAPI which already knows the correct API_BASE (local or hosted)
     try {
-        const testResponse = await fetch('http://localhost:3000/api/branches', {
-            headers: {
-                'Content-Type': 'application/json',
-                'x-user-role': loggedInUser.role
-            }
-        });
-        
-        if (!testResponse.ok) {
-            throw new Error(`API access failed: ${testResponse.status}`);
-        }
-        
+        await DataAPI.getBranches();
         console.log('API access verified'); // Debug log
     } catch (error) {
         console.error('API access test failed:', error);
